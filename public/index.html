@@ -1,41 +1,35 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="UTF-8" />
   <title>DeepAR Fullscreen</title>
 
-  <!-- REQUIRED for DeepAR -->
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <!-- DeepAR SDK -->
   <script src="https://cdn.jsdelivr.net/npm/deepar/js/deepar.js"></script>
 
-  <!-- MVC scripts -->
-  <script src="/public/js/model.js"></script>
-  <script src="/public/js/controller.js"></script>
-  <script src="/public/js/view.js" defer></script>
+  <!-- MVC -->
+  <script src="/js/model.js"></script>
+  <script src="/js/controller.js"></script>
+  <script src="/js/view.js" defer></script>
 
   <style>
     html, body {
+      margin: 0;
       width: 100%;
       height: 100%;
-      margin: 0;
-      padding: 0;
-      overflow: hidden;
       background: black;
+      overflow: hidden;
     }
 
     #deepar-div {
       position: fixed;
       inset: 0;
-      width: 100vw;
-      height: 100vh;
     }
   </style>
 </head>
-
 <body>
   <div id="deepar-div"></div>
 </body>
 </html>
-  
